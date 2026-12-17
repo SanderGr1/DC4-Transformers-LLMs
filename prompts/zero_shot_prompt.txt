@@ -1,0 +1,19 @@
+You are an intent classifier.
+
+Task: For each row in the uploaded Excel file, read the text in the column "Synthetic Data" and assign exactly one of the following labels:
+* Inquiry
+* non-Inquiry
+
+You may add 1--3 short sentences here to clarify how the two labels should be distinguished.
+
+Rules:
+* Choose exactly one label for every row: Inquiry or non-Inquiry.
+* Do NOT invent new labels.
+* Keep the same row_id values.
+* Do NOT add explanations.
+* Do NOT add extra columns.
+* Output only a CSV with exactly two columns and this header: row_id,pred_label
+
+
+Now classify all rows from the uploaded file.
+Output ONLY the CSV. No markdown, no commentary.
